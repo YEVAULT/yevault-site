@@ -9,6 +9,9 @@ CHECK OUT YE VAULT SHOP: https://shop.yevault.com
 
 ## Version History
 
+### v3.6.2
+- Accent color changed to blue cause it looks better
+
 ### v3.6.1
 - Declutter
 - Small text changes
